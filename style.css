@@ -1394,3 +1394,150 @@ a:focus-visible {
     outline-color: #f1f3f9;
 }
 
+
+
+/* =========================================================
+   HERO TEXT: darker greys, readable over the video
+========================================================= */
+
+.hero-kicker,
+.scroll-indicator {
+    color: #4a4a4a;
+}
+
+
+.hero h2,
+.hero-affiliation {
+    color: #3a3a3a;
+}
+
+
+/* =========================================================
+   RESEARCH: next steps
+========================================================= */
+
+.research-next {
+    max-width: 680px;
+
+    margin-top: 70px;
+}
+
+
+.research-next h3 {
+    margin-bottom: 12px;
+
+    font-family: var(--serif);
+
+    font-size: 26px;
+    font-weight: 500;
+}
+
+
+.research-next p {
+    font-size: 15px;
+}
+
+
+/* =========================================================
+   PUBLICATIONS: in preparation
+========================================================= */
+
+.publication-prep {
+    list-style: none;
+}
+
+
+.publication-prep li + li {
+    margin-top: 26px;
+}
+
+
+.publication-prep h4 {
+    margin-bottom: 6px;
+
+    font-family: var(--serif);
+
+    font-size: 19px;
+    font-weight: 500;
+
+    line-height: 1.4;
+}
+
+
+/* =========================================================
+   TALKS: place line
+========================================================= */
+
+.timeline-content .timeline-place {
+    margin-bottom: 6px;
+
+    color: var(--text-muted);
+}
+
+
+/* =========================================================
+   BACKGROUND
+========================================================= */
+
+.background-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 60px 70px;
+}
+
+
+.background-group h3 {
+    padding-bottom: 14px;
+
+    font-family: var(--serif);
+
+    font-size: 23px;
+    font-weight: 500;
+
+    border-bottom: 1px solid var(--border);
+}
+
+
+.background-group dl > div {
+    padding: 14px 0;
+
+    border-bottom: 1px solid var(--border);
+}
+
+
+.background-group dt {
+    font-size: 13px;
+
+    color: var(--text-muted);
+}
+
+
+.background-group dd {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+
+.contact-email {
+    margin-top: 18px;
+}
+
+
+.contact-email a {
+    border-bottom: 1px solid currentColor;
+
+    color: var(--text);
+}
+
+
+@media (max-width: 650px) {
+
+    .background-grid {
+        grid-template-columns: 1fr;
+
+        gap: 45px;
+    }
+
+}
