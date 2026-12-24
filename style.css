@@ -510,89 +510,80 @@ strong {
    PUBLICATIONS
 ========================================================= */
 
-.publication {
-    display: grid;
-
-    grid-template-columns: 100px 1fr;
-
-    gap: 40px;
-
-    padding: 35px 0;
-
-    border-top: 1px solid var(--border);
+.publication-intro {
+    margin-bottom: 45px;
 }
 
 
-.publication-year {
-    font-size: 14px;
+.paper-group {
+    margin: 50px 0 24px;
 
-    color: var(--text-muted);
+    font-size: 15px;
+    font-weight: 600;
+
+    letter-spacing: 3px;
+    text-transform: uppercase;
 }
 
 
-.publication-content h3 {
-    max-width: 720px;
+.paper {
+    max-width: 760px;
 
-    margin-bottom: 12px;
+    margin-bottom: 30px;
+    padding-left: 22px;
 
-    font-family: var(--serif);
-
-    font-size: 25px;
-    font-weight: 500;
-
-    line-height: 1.4;
+    border-left: 2px solid var(--border-dark);
 }
 
 
-.publication-authors {
-    margin-bottom: 5px;
+.paper h4 {
+    margin-bottom: 4px;
 
-    font-size: 14px;
+    font-size: 18px;
+    font-weight: 600;
+
+    line-height: 1.5;
 }
 
 
-.publication-journal {
-    font-size: 14px;
+.paper-authors {
+    margin-bottom: 4px;
 
     font-style: italic;
 }
 
 
-.publication-links {
-    display: flex;
-
-    gap: 18px;
-
-    margin-top: 20px;
+.paper-extra {
+    margin-left: 14px;
 }
 
 
-.publication-links a {
-    padding-bottom: 2px;
+/* gold links, matching the cosmic web background */
 
-    border-bottom: 1px solid var(--text);
+.publication-intro a,
+.paper-ref a {
+    color: #f0b03f;
 
-    font-size: 13px;
+    border-bottom: 1px dotted currentColor;
 
-    transition: opacity 0.2s ease;
+    transition: color 0.2s ease;
 }
 
 
-.publication-links a:hover {
-    opacity: 0.5;
+.publication-intro a:hover,
+.paper-ref a:hover {
+    color: #ffd27d;
 }
 
 
-.publication-note {
-    padding-top: 25px;
+@media (max-width: 650px) {
 
-    border-top: 1px solid var(--border);
-}
+    .paper-extra {
+        display: block;
 
+        margin-left: 0;
+    }
 
-.publication-note p {
-    font-size: 14px;
-    font-style: italic;
 }
 
 
@@ -1048,18 +1039,6 @@ a:focus-visible {
     }
 
 
-    .publication {
-        grid-template-columns: 1fr;
-
-        gap: 10px;
-    }
-
-
-    .publication-content h3 {
-        font-size: 22px;
-    }
-
-
     .timeline-item {
         grid-template-columns: 1fr;
 
@@ -1435,32 +1414,6 @@ a:focus-visible {
 
 .research-next p {
     font-size: 15px;
-}
-
-
-/* =========================================================
-   PUBLICATIONS: in preparation
-========================================================= */
-
-.publication-prep {
-    list-style: none;
-}
-
-
-.publication-prep li + li {
-    margin-top: 26px;
-}
-
-
-.publication-prep h4 {
-    margin-bottom: 6px;
-
-    font-family: var(--serif);
-
-    font-size: 19px;
-    font-weight: 500;
-
-    line-height: 1.4;
 }
 
 
