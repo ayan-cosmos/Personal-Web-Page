@@ -530,34 +530,6 @@ strong {
 }
 
 
-.publication-content h3 {
-    max-width: 720px;
-
-    margin-bottom: 12px;
-
-    font-family: var(--serif);
-
-    font-size: 25px;
-    font-weight: 500;
-
-    line-height: 1.4;
-}
-
-
-.publication-authors {
-    margin-bottom: 5px;
-
-    font-size: 14px;
-}
-
-
-.publication-journal {
-    font-size: 14px;
-
-    font-style: italic;
-}
-
-
 .publication-links {
     display: flex;
 
@@ -1055,11 +1027,6 @@ a:focus-visible {
     }
 
 
-    .publication-content h3 {
-        font-size: 22px;
-    }
-
-
     .timeline-item {
         grid-template-columns: 1fr;
 
@@ -1452,15 +1419,20 @@ a:focus-visible {
 }
 
 
-.publication-prep h4 {
-    margin-bottom: 6px;
+.reference {
+    max-width: 720px;
 
     font-family: var(--serif);
 
-    font-size: 19px;
-    font-weight: 500;
+    font-size: 18px;
+    line-height: 1.6;
 
-    line-height: 1.4;
+    color: var(--text-light);
+}
+
+
+.reference em {
+    color: var(--text);
 }
 
 
